@@ -50,13 +50,17 @@ out-of-sample testing period.
 ## Results
 
 Efficient Frontier:
-<img width="500" height="350" alt="Screenshot 2026-12-31 170204" src="https://github.com/user-attachments/assets/731ce0d3-e315-456a-9b42-d6c19e8295d3" />
+<img width="1182" height="771" alt="Screenshot 2026-12-31 170204" src="https://github.com/user-attachments/assets/7a854582-9c41-4b90-a990-c2bda624f9a0" />
+
 
 Portfolio allocation:
-<img width="500" height="350" alt="Screenshot 2026-12-31 170831" src="https://github.com/user-attachments/assets/c3ef146b-9493-4ed0-9263-638fddbccc39" />
+<img width="1332" height="725" alt="Screenshot 2026-12-31 170831" src="https://github.com/user-attachments/assets/185b6120-73dd-4bbb-b7fa-74db8ba0227c" />
+
 
 Backtest Preformance:
-<img width="500" height="350" alt="Screenshot 2026-12-31 170853" src="https://github.com/user-attachments/assets/4295f2dc-10ce-42c6-813a-5013f12f2857" />
+<img width="1467" height="772" alt="Screenshot 2026-12-31 170853" src="https://github.com/user-attachments/assets/824d04e8-7985-42f7-9ab7-2a7eadfc03eb" />
+
+
 
 
 ## Limitations
