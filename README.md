@@ -47,6 +47,13 @@ constrained Markowitz portfolio, which
 outperformed SPY during the selected
 out-of-sample testing period.
 
+## Results
+
+Efficient Frontier:
+<img width="1182" height="771" alt="Screenshot 2026-12-31 170204" src="https://github.com/user-attachments/assets/731ce0d3-e315-456a-9b42-d6c19e8295d3" />
+
+
+
 ## Limitations
 
 - Historical returns do not guarantee future results.
