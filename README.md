@@ -56,7 +56,7 @@ This project uses historical simulation to estimate both metrics from observed p
 
 -Maximum Drawdown: Measures the largest peak-to-trough decline in portfolio value over the evaluation period.
 
-$MDD = \frac{Peak\quadValue-Trough\Value}{Peak\quadValue}$
+$MDD = \frac{\text{Peak Value}-\text{Trough Value}}{\text{Peak Value}}$
 
 Helps evaluate the severity of historical losses and the portfolio's ability to withstand market turndowns.
 
