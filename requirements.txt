@@ -1,0 +1,9 @@
+Requirements for quantitative-portfolio-analysis:
+yfinance
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+jupyter
+ipykernel
