@@ -40,10 +40,12 @@ The equal-weight portfolio outperformed the constrained Markowitz portfolio, whi
 
 -Sharpe Ratio: The Sharpe Ratio measures a portfolios excess return relative to its volatility. It evaluates how much return an investor receives for each unit of risk taken.
 
-$\Sharpe Ratio = \frac{R_p-R_f}{\sigma_p}$
+$Sharpe Ratio = \frac{R_p-R_f}{\sigma_p}$
 
-  $(\R_p)$ = Annualized portfolio return
-  $(\R_f)$ = Risk-free rate of returm
+  $(R_p)$ = Annualized portfolio return
+  
+  $(R_f)$ = Risk-free rate of return
+  
   $(\sigma_p)$ = Annualized portfolio volatility
 
 ## Limitations
