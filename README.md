@@ -40,13 +40,29 @@ The equal-weight portfolio outperformed the constrained Markowitz portfolio, whi
 
 -Sharpe Ratio: The Sharpe Ratio measures a portfolios excess return relative to its volatility. It evaluates how much return an investor receives for each unit of risk taken.
 
-$Sharpe Ratio = \frac{R_p-R_f}{\sigma_p}$
+Sharpe Ratio $= \frac{R_p-R_f}{\sigma_p}$
 
   $(R_p)$ = Annualized portfolio return
   
   $(R_f)$ = Risk-free rate of return
   
   $(\sigma_p)$ = Annualized portfolio volatility
+
+A higher Sharpe Ratio generally indicates better risk-adjusted performance.
+
+-Value at Risk (VaR) and Conditional Value at Risk (CVaR): Value at Risk (VaR) estimates the potential loss of a portfolio over a specified time horizon at a given confidence level. Conditional Value at Risk (CVaR), also known as Expected Shortfall, measures the average loss among outcomes that exceed the VaR threshold.
+
+This project uses historical simulation to estimate both metrics from observed portfolio returns.
+
+-Maximum Drawdown: Measures the largest peak-to-trough decline in portfolio value over the evaluation period.
+
+$MDD = \min_t\left(\frac{V_t}{\max_{s\leq t}V_s}-1\right)$
+
+$(V_t)$ = Portfolio value at time $(t)$
+
+$(\max_{s\leq t}V_s)$ = Highest portfolio value reached up to time $(t)$
+
+Helps evaluate the severity of historical losses and the portfolio's ability to withstand market turndowns.
 
 ## Limitations
 
