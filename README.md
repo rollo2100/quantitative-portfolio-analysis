@@ -29,6 +29,8 @@ Portfolio Theory to a diversified universe of
 
 Modern Portfolio Theory was used to construct a portfolio that maximizes the Sharpe ratio subject to long-only constraints and a maximum 15% allocation per asset. Expected returns were estimated using historical average daily returns, annualized by multiplying by 252. Portfolio weights were optimized using SciPy's Sequential Least Squares Programming (SLSQP) algorithm. 10 stocks were selected out of 20 based on their performance from 1/1/2017 to 1/1/2024.  The portfolio was then tested from 1/1/2024 to 12/30/2026.
 
+Note: In order to stay true to the original weights selected, this was a daily rebalanced portfolio rather than a traditional buy and hold portfolio.
+
 <img width="1332" height="725" alt="Screenshot 2026-12-31 170831" src="https://github.com/user-attachments/assets/185b6120-73dd-4bbb-b7fa-74db8ba0227c" />
 
 
